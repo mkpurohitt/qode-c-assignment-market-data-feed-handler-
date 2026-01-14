@@ -1,0 +1,10 @@
+build/
+CMakeFiles/
+.vscode/
+CMakeCache.txt
+cmake_install.cmake
+Makefile
+*.o
+exchange_server
+feed_handler
+*.csv
